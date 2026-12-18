@@ -1,0 +1,4 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+ android:initialLayout="@layout/cover_panel" android:initialKeyguardLayout="@layout/cover_panel"
+ android:minWidth="339dp" android:minHeight="352dp" android:resizeMode="vertical|horizontal"
+ android:widgetCategory="keyguard" android:previewImage="@drawable/cover_earth" android:updatePeriodMillis="0"/>

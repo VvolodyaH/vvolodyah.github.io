@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:id="@+id/flex" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#020e0c" android:orientation="vertical" android:gravity="center_horizontal" android:padding="12dp">
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text=" ORBITA-83     //     FLEX   01" android:background="#82ffc2" android:textColor="#051a10" android:fontFamily="monospace" android:textSize="13sp"/>
+ <TextClock android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="HH:mm" android:format24Hour="HH:mm" android:textColor="#cbffe2" android:fontFamily="monospace" android:textSize="46sp"/>
+ <TextClock android:id="@+id/date_it" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="EEE dd MMM yyyy" android:format24Hour="EEE dd MMM yyyy" android:textColor="#84ffba" android:fontFamily="monospace" android:textSize="14sp"/>
+ <TextClock android:id="@+id/date_neutral" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="yyyy-MM-dd" android:format24Hour="yyyy-MM-dd" android:textColor="#84ffba" android:fontFamily="monospace" android:textSize="14sp"/>
+ <ImageView android:id="@+id/cover_map" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:src="@drawable/cover_earth" android:contentDescription="Earth"/>
+ <TextView android:id="@+id/cover_open" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="&gt; OPEN TERMINAL  ▸" android:textColor="#ffa563" android:fontFamily="monospace" android:textSize="14sp" android:padding="5dp"/>
+</LinearLayout>
