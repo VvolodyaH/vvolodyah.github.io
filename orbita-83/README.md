@@ -2,7 +2,7 @@
 
 An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between 17 channels without leaving your home screen.
 
-[**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.6.apk) · [Android Studio ZIP](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.6_AndroidStudio.zip) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.6.apk) · [Android Studio ZIP](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.6_AndroidStudio.zip) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
 New in 6.6 • Home and the app drawer stay upright when you turn your phone. Tablets, Flex and the standalone wallpaper keep their previous rotation behavior.
 
@@ -186,6 +186,6 @@ The nearest upcoming events appear first. Sources include Launch Library, ECB me
 
 ## Build and attribution
 
-Open [Orbita](Orbita/) in Android Studio with SDK 35. Run `./gradlew assembleDebug` from that directory. The private release signing key is excluded.
+Open the [Orbita 83 repository](https://github.com/VvolodyaH/orbita-83) in Android Studio with SDK 35. Run `./gradlew assembleDebug` from that directory. The private release signing key is excluded.
 
-Maps use Natural Earth data. Flight reports come from adsb.lol under ODbL 1.0. Weather and place names use Open-Meteo and GeoNames. RainViewer radar is intended for personal, non-commercial use. The project includes the SGP4 license. External feeds may be delayed or unavailable. [SGP4 license](Orbita/SGP4-LICENSE.txt)
+Maps use Natural Earth data. Flight reports come from adsb.lol under ODbL 1.0. Weather and place names use Open-Meteo and GeoNames. RainViewer radar is intended for personal, non-commercial use. The project includes the SGP4 license. External feeds may be delayed or unavailable. [SGP4 license](https://github.com/VvolodyaH/orbita-83/blob/main/SGP4-LICENSE.txt)
