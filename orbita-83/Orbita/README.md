@@ -1,4 +1,10 @@
-# Orbita 83 · 6.6
+# Orbita 83 · 6.7
+
+From 6.7 onward, Orbita checks the published version on GitHub Pages once a day while Home, Flex or settings are active. A newer build shows UPDATE in the header. Open CFG and tap the version button to visit the download page or check again. Installation always requires your action.
+
+Each 14-second check combines the device’s Wi-Fi address and default gateway with mDNS and SSDP replies. HOST counts distinct addresses from the latest check. The panel favors advertised friendly names, then service or model names. Checks run every five minutes while Orbita is visible and unlocked. Silent devices and isolated clients may be missing. One device can use more than one address. After the first WLAN check, an orange WLAN + line identifies an address absent from the previous check on that network. It stays for a minute. A changed IP can trigger the same notice. Orbita keeps no offline device history.
+
+Dalla 6.7 il controllo su GitHub Pages avviene una volta al giorno con Home, Flex o impostazioni in uso. Dopo un errore riprova dopo un’ora. Da CFG puoi controllare manualmente o aprire la pagina di download. L’installazione è manuale.
 
 On phones, the main Home screen and the app drawer stay in portrait orientation. Tablet, cover display and standalone wallpaper layouts keep their original orientation behavior.
 
@@ -76,7 +82,7 @@ Su Home e Flex tocca lo sfondo una volta da NAV / TERRA. Puoi anche scegliere WL
 
 La prima riga mostra nome della rete e canale primario. AP identifica il punto di accesso tramite BSSID. Seguono frequenza in MHz, intensità ricevuta in dBm e velocità di collegamento in Mb/s. Android può oscurare gli identificatori senza permesso di posizione precisa o con localizzazione spenta. Con VPN la ricerca viene sospesa.
 
-Con Orbita visibile e sbloccata il rilevamento parte sulla rete Wi-Fi attiva e si ripete ogni 5 minuti. Ogni sessione dura 14 secondi. L'opzione “WLAN / Rileva dispositivi ogni 5 min” permette di disattivarlo. Android NSD cerca servizi mDNS di stampa, Cast, AirPlay, SMB, HTTP, workstation e audio. Gli indirizzi risolti vengono raggruppati per IP. Un indirizzo può appartenere al telefono stesso. Il nome è quello del servizio. Dispositivi silenziosi o isolati possono mancare e un singolo dispositivo può avere più IP. I dati restano in memoria locale. LISTEN indica una ricerca in corso, READY una conclusa e PARTIAL una ricerca avviata solo per alcuni servizi. I secondi indicano il tempo trascorso dalla fine della ricerca. Le pagine cambiano ogni 8 secondi.
+Con Orbita visibile e sbloccata la ricerca dura 14 secondi ogni 5 minuti. WLAN usa i dati Android del telefono e del gateway insieme ai servizi mDNS e alle risposte SSDP. Preferisce il nome dichiarato dal dispositivo. HOST conta gli indirizzi distinti rilevati. Alcuni dispositivi possono restare invisibili o avere più indirizzi. Il primo ciclo stabilisce il riferimento. Per un minuto SYSLOG mostra WLAN + per gli indirizzi comparsi rispetto al ciclo precedente sulla stessa rete. Anche un cambio di IP può attivare l’avviso. Nessuno storico su disco. LISTEN indica una ricerca in corso, READY una conclusa e PARTIAL una ricerca avviata solo per alcuni servizi.
 
 ## NAV / TERRA e satelliti
 

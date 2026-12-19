@@ -1,12 +1,10 @@
-# Orbita 83 · v6.6
+# Orbita 83 · v6.7
 
 An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between 17 channels without leaving your home screen.
 
-[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.6.apk) · [Android Studio ZIP](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.6_AndroidStudio.zip) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.7.apk) · [Android Studio ZIP](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.7_AndroidStudio.zip) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
-New in 6.6 • Home and the app drawer stay upright when you turn your phone. Tablets, Flex and the standalone wallpaper keep their previous rotation behavior.
-
-Source preview 6.7 • Improved WLAN device names, SYSLOG alerts for new addresses and automatic update checks. The signed APK is still v6.6. [Source ZIP 6.7](https://vvolodyah.github.io/orbita-83/Orbita83_6.7_AndroidStudio.zip)
+New in 6.7 • WLAN combines Wi-Fi details with mDNS and SSDP. SYSLOG flags newly detected addresses. Orbita checks GitHub Pages for updates once a day while in use.
 
 ## English edition
 
@@ -18,7 +16,7 @@ Captured in English on an offline Android emulator. A CITY label marks the fallb
 
 ### Choose a display
 
-Install the APK on Android 8 or later. Open Orbita 83 and select it as your default Home app, or choose Orbita in Android’s live wallpaper picker to keep your current launcher. Italian as the primary system language enables Italian settings. Other languages use English.
+Install the APK on Android 8 or later. Open Orbita 83 and select it as your default Home app, or choose Orbita in Android’s live wallpaper picker to keep your current launcher. Italian as the primary system language enables Italian settings. Other languages use English. From 6.7 onward, Orbita checks the published version on GitHub Pages once a day while Home, Flex or settings are active. A newer build shows UPDATE in the header. Open CFG and tap the version button to visit the download page or check again. Installation always requires your action.
 
 ### Launch an app
 
@@ -66,7 +64,7 @@ Open-Meteo supplies temperature in °C, conditions, wind speed in km/h and relat
 
 <a href="screenshots/modules/terminal.png"><img width="620" alt="Terminal log — Orbita 83 sample display" src="screenshots/modules/terminal.png"></a>
 
-The command loop prints readings from the current channel, weather, aircraft, power and available sensors. Magnetic field strength is in microteslas and pressure in hPa. STEPS COUNTER shows the total since local midnight when enabled. The typing effect and hexadecimal columns are visual effects. No shell commands run.
+The command loop prints readings from the current channel, weather, aircraft, power and available sensors. Magnetic field strength is in microteslas and pressure in hPa. STEPS COUNTER shows the total since local midnight when enabled. The typing effect and hexadecimal columns are visual effects. No shell commands run. After the first WLAN check, an orange WLAN + line identifies an address absent from the previous check on that network. It stays for a minute. A changed IP can trigger the same notice. Orbita keeps no offline device history.
 
 ### `NET / IO` · Network throughput
 
@@ -92,7 +90,7 @@ The rotating globe uses Natural Earth coastlines. The daylight boundary follows 
 
 <a href="screenshots/modules/wifi.png"><img width="620" alt="Local Wi-Fi — Orbita 83 sample display" src="screenshots/modules/wifi.png"></a>
 
-Read the network name, access point BSSID, primary channel, frequency, signal in dBm and negotiated link rate in Mb/s. With discovery enabled, Android listens for local mDNS services for 14 seconds every five minutes while Orbita is visible and unlocked. HOST counts distinct resolved IP addresses. Silent or isolated devices can be missing. The router may list additional clients.
+Read the network name, access point BSSID, primary channel, frequency, signal in dBm and negotiated link rate in Mb/s. Each 14-second check combines the device’s Wi-Fi address and default gateway with mDNS and SSDP replies. HOST counts distinct addresses from the latest check. The panel favors advertised friendly names, then service or model names. Checks run every five minutes while Orbita is visible and unlocked. Silent devices and isolated clients may be missing. One device can use more than one address.
 
 ### `HF / PROPAGATION` · Radio reception paths
 

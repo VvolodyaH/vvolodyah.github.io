@@ -387,6 +387,7 @@ class Panel implements SensorEventListener {
  Intent battery;long nextBattery;
  String positionKey="";long displayedFix;
  void data(){
+  if((ctx instanceof Home||ctx instanceof Main)&&Fix.clients.contains(ctx))Updates.check(ctx,false);
   if((ctx instanceof Home||ctx instanceof Main)&&Fix.clients.contains(ctx))Lan.instance.tick(ctx,SystemClock.elapsedRealtime());
   titles[0]=Lang.text("NAV / TERRA");
   Date now=new Date();
@@ -511,6 +512,10 @@ class Panel implements SensorEventListener {
   label("ORBITA-83",0,11,14,white);
   boolean active=SystemClock.elapsedRealtime()<noticeUntil;
   String marker=active?Wire.labels[priority]+" / "+notice.src:SystemClock.elapsedRealtime()<eventUntil?event:"// "+(page+1)+"  "+bytes[(int)(t*3)&63];
+  if(!active&&(ctx instanceof Home||ctx instanceof Main)){
+   String version=Updates.available(ctx);
+   if(!version.isEmpty())marker="UPDATE "+version+" > CFG";
+  }
   label(clipText(marker,21),90,10,10,active?code(priority):SystemClock.elapsedRealtime()<eventUntil?orange:green);
   label(offline?"LINK OFF":"RX  "+bytes[(int)(t*9)&63],-w,10,10,orange);
   for(int i=0;i<15;i++)box(w-56-i*3,2,1.8f,9,i%4==0?orange:dim);
@@ -748,7 +753,7 @@ class Panel implements SensorEventListener {
   label(l.rate>0?l.rate+" Mb/s":"-- Mb/s",-w+9,69,10,green);
   line(9,77,w-9,77,dim);
   Map<String,String> list=l.active!=null?l.active.found:l.hosts;
-  label("mDNS / "+list.size()+" HOST",9,91,10,green);
+  label("LAN / "+list.size()+" HOST",9,91,10,green);
   long seconds=(SystemClock.elapsedRealtime()-l.stamp)/1000;
   label(l.state+(l.stamp>0&&l.active==null?"  "+seconds+" s":""),-w+9,91,10,orange);
   if(list.isEmpty()){
@@ -1113,6 +1118,11 @@ class Panel implements SensorEventListener {
  }
  float smooth(float u){u=Math.min(1,Math.max(0,u));return u*u*(3-2*u);}
  void shell(float w,float h){
+  String arrival=radioVisible&&p.getBoolean("lanAuto",true)?Lan.instance.report(SystemClock.elapsedRealtime()):"";
+  if(!arrival.isEmpty()){
+   label(clipText(arrival,(int)((w-14)/5.8f)),7,28,9.5f,orange);
+   c.save();c.translate(0,12);h-=12;
+  }
   int row=(int)(t/1.26f),rows=(int)((h-29)/11);
   float phase=t/1.26f-row;
   int cols=(int)((w-17)/5.7f);
@@ -1151,6 +1161,7 @@ class Panel implements SensorEventListener {
    }
   }
   if(w>265)line(dock,19,dock,h,dim);
+  if(!arrival.isEmpty())c.restore();
   c.restore();
  }
 }

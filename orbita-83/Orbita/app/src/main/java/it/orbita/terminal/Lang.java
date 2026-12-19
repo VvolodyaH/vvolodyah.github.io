@@ -107,7 +107,7 @@ final class Lang {
    case "CELL / RF · Permesso posizione precisa":return "CELL / RF · Precise location access";
    case "Posizione precisa già autorizzata":return "Precise location already allowed";
    case "WLAN / Rileva dispositivi ogni 5 min":return "WLAN / Detect devices every 5 min";
-   case "WLAN / LINK mostra i dispositivi che pubblicano servizi locali. Per leggere SSID e BSSID abilita la posizione precisa. NAV mostra i satelliti GPS usati / ricevuti al rilevamento. I trattini indicano dati mancanti.":return "WLAN / LINK shows devices advertising local services. Allow precise location to read the SSID and BSSID. NAV shows GPS satellites used / received at the last fix. Dashes indicate missing data.";
+   case "WLAN / LINK mostra telefono, gateway e dispositivi rilevati tramite mDNS e SSDP. I nuovi indirizzi appaiono nel SYSLOG. Per leggere SSID e BSSID abilita la posizione precisa. NAV mostra i satelliti GPS usati / ricevuti al rilevamento. I trattini indicano dati mancanti.":return "WLAN / LINK shows this device, the gateway and devices found through mDNS and SSDP. New addresses appear in SYSLOG. Allow precise location to read the SSID and BSSID. NAV shows GPS satellites used / received at the last fix. Dashes indicate missing data.";
    case "Rotazione canali · 36 s":return "Channel rotation · 36 s";
    case "Eventi automatici":return "Automatic events";
    case "USGS, NOAA e orbita ISS":return "USGS, NOAA and ISS orbit";

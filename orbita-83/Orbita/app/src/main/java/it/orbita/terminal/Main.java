@@ -11,8 +11,21 @@ import android.net.Uri;
 public class Main extends Activity {
  Panel panel;
  TextView status;
+ Button versionButton;
+ void versionLabel(){
+  if(versionButton==null)return;
+  String name=Updates.available(this);
+  boolean it=Lang.italian;
+  versionButton.setEnabled(!Updates.busy);
+  versionButton.setText(Updates.busy?(it?"Verifica in corso…":"Checking…"):
+    !name.isEmpty()?(it?"Aggiorna a ":"Update to ")+name+" / GitHub":
+    panel.p.getLong(Updates.LAST,0)==0?(it?"Controlla aggiornamenti":"Check for updates"):
+    panel.p.getBoolean(Updates.OK,false)?(it?"App aggiornata · Ricontrolla":"Up to date · Check again"):
+    (it?"Verifica fallita · Riprova":"Check failed · Retry"));
+ }
  Button gps;
  final SharedPreferences.OnSharedPreferenceChangeListener observer=(prefs,key)->{
+  if(Updates.LAST.equals(key))versionLabel();
   if(("fix".equals(key)||"posState".equals(key)||"town55".equals(key))&&status!=null)status.post(()->{if(!isFinishing()&&!isDestroyed())showStatus();});
  };
  void showStatus(){
@@ -277,7 +290,13 @@ public class Main extends Activity {
   ScrollView s=new ScrollView(this);s.setBackgroundColor(0xff030c0a);
   menu=new LinearLayout(this);menu.setOrientation(1);s.addView(menu);
   s.setOnApplyWindowInsetsListener((v,i)->{int pad=Math.max(dp(20),(v.getResources().getDisplayMetrics().widthPixels-dp(520))/2);int[] edges=Surface.edges(i);v.setPadding(pad+edges[0],edges[1]+dp(8),pad+edges[2],edges[3]+dp(20));return i;});
-  text("ORBITA  /  83   REV.66",26);
+  text("ORBITA  /  83   REV.67",26);
+  versionButton=button("",v->{
+   if(Updates.available(this).isEmpty()){Updates.check(this,true);versionLabel();}
+   else try{startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse(Updates.SITE)));}
+   catch(ActivityNotFoundException ex){Toast.makeText(this,Updates.SITE,Toast.LENGTH_LONG).show();}
+  });
+  versionLabel();
   button(Lang.text("Flip / Configura schermo esterno"),v->flexMenu());
   button(Lang.text("Prova Home Orbita"),v->startActivity(new Intent(this,Home.class).putExtra("trial",true)));
   button(Lang.text("Scegli Home predefinita"),v->{try{startActivity(new Intent(android.provider.Settings.ACTION_HOME_SETTINGS));}catch(Exception e){startActivity(new Intent(android.provider.Settings.ACTION_SETTINGS));}});
@@ -318,7 +337,7 @@ public class Main extends Activity {
    else Toast.makeText(this,Lang.text("Posizione precisa già autorizzata"),0).show();
   });
   toggle(Lang.text("WLAN / Rileva dispositivi ogni 5 min"),"lanAuto",true);
-  text(Lang.text("WLAN / LINK mostra i dispositivi che pubblicano servizi locali. Per leggere SSID e BSSID abilita la posizione precisa. NAV mostra i satelliti GPS usati / ricevuti al rilevamento. I trattini indicano dati mancanti."),14);
+  text(Lang.text("WLAN / LINK mostra telefono, gateway e dispositivi rilevati tramite mDNS e SSDP. I nuovi indirizzi appaiono nel SYSLOG. Per leggere SSID e BSSID abilita la posizione precisa. NAV mostra i satelliti GPS usati / ricevuti al rilevamento. I trattini indicano dati mancanti."),14);
   toggle(Lang.text("Rotazione canali · 36 s"),"rotate",true);
   toggle(Lang.text("Eventi automatici"),"events",true);
   toggle(Lang.text("USGS, NOAA e orbita ISS"),"feeds",true);
@@ -355,7 +374,7 @@ public class Main extends Activity {
  }
  public void onBackPressed(){if(full){full=false;show();}else super.onBackPressed();}
  protected void onSaveInstanceState(Bundle b){super.onSaveInstanceState(b);b.putBoolean("full",full);}
- protected void onResume(){super.onResume();Fix.foreground(this,true);FlipAgent.config=Home.compact(this);
+ protected void onResume(){super.onResume();Updates.check(this,false);versionLabel();Fix.foreground(this,true);FlipAgent.config=Home.compact(this);
   if(getIntent().getBooleanExtra("showFlex",false)){getIntent().removeExtra("showFlex");flexMenu();}
   if(FlipAgent.enabled(this)&&FlipAgent.instance==null)FlipAgent.set(this,true);
   lockLabel();panel.p.registerOnSharedPreferenceChangeListener(observer);panel.listen(true);if(gps!=null)sync();else if(panel.p.getBoolean("gps",false))Fix.check(this,null);preview.invalidate();}
