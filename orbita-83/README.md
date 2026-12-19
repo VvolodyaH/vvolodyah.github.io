@@ -1,10 +1,10 @@
-# Orbita 83 · v6.7
+# Orbita 83 · v6.8
 
 An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between 17 channels without leaving your home screen.
 
-[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.7.apk) · [Android Studio ZIP](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.7_AndroidStudio.zip) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.8.apk) · [6.8 WLAN source](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.8) · [6.7 Android Studio ZIP](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.7_AndroidStudio.zip) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
-New in 6.7 • WLAN combines Wi-Fi details with mDNS and SSDP. SYSLOG flags newly detected addresses. Orbita checks GitHub Pages for updates once a day while in use.
+New in 6.8 • WLAN now finds devices that answer a ping even when they advertise no services. Local DNS can supply their names. Sleeping devices may be missed.
 
 ## English edition
 
@@ -90,7 +90,7 @@ The rotating globe uses Natural Earth coastlines. The daylight boundary follows 
 
 <a href="screenshots/modules/wifi.png"><img width="620" alt="Local Wi-Fi — Orbita 83 sample display" src="screenshots/modules/wifi.png"></a>
 
-Read the network name, access point BSSID, primary channel, frequency, signal in dBm and negotiated link rate in Mb/s. Each 14-second check combines the device’s Wi-Fi address and default gateway with mDNS and SSDP replies. HOST counts distinct addresses from the latest check. The panel favors advertised friendly names, then service or model names. Checks run every five minutes while Orbita is visible and unlocked. Silent devices and isolated clients may be missing. One device can use more than one address.
+Read the network name, access point BSSID, primary channel, frequency, signal in dBm and negotiated link rate in Mb/s. Each 14-second check combines the device’s Wi-Fi address and default gateway with mDNS and SSDP replies. On private IPv4 Wi-Fi networks from /24 to /30, Orbita also sends up to two ICMP echo requests per address. Reverse DNS can identify devices that respond. HOST counts distinct addresses from the latest check. The panel favors advertised friendly names, then service or model names. Checks run every five minutes while Orbita is visible and unlocked. Silent devices and isolated clients may be missing. One device can use more than one address.
 
 ### `HF / PROPAGATION` · Radio reception paths
 
@@ -186,6 +186,6 @@ The nearest upcoming events appear first. Sources include Launch Library, ECB me
 
 ## Build and attribution
 
-Open the [Orbita 83 repository](https://github.com/VvolodyaH/orbita-83) in Android Studio with SDK 35. Run `./gradlew assembleDebug` from that directory. The private release signing key is excluded.
+For the 6.7 source project, open the [Orbita 83 repository](https://github.com/VvolodyaH/orbita-83) in Android Studio with SDK 35. Run `./gradlew assembleDebug` from that directory. The private release signing key is excluded.
 
 Maps use Natural Earth data. Flight reports come from adsb.lol under ODbL 1.0. Weather and place names use Open-Meteo and GeoNames. RainViewer radar is intended for personal, non-commercial use. The project includes the SGP4 license. External feeds may be delayed or unavailable. [SGP4 license](https://github.com/VvolodyaH/orbita-83/blob/main/SGP4-LICENSE.txt)
