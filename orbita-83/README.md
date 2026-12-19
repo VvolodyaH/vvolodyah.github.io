@@ -6,6 +6,8 @@ An Android launcher and live wallpaper with a rotating Earth, local weather and 
 
 New in 6.6 • Home and the app drawer stay upright when you turn your phone. Tablets, Flex and the standalone wallpaper keep their previous rotation behavior.
 
+Source preview 6.7 • Improved WLAN device names, SYSLOG alerts for new addresses and automatic update checks. The signed APK is still v6.6. [Source ZIP 6.7](https://vvolodyah.github.io/orbita-83/Orbita83_6.7_AndroidStudio.zip)
+
 ## English edition
 
 <a href="screenshots/earth.png"><img width="190" src="screenshots/earth.png" alt="Home"></a> <a href="screenshots/flex.png"><img width="190" src="screenshots/flex.png" alt="Flex preview"></a> <a href="screenshots/apps.png"><img width="190" src="screenshots/apps.png" alt="App drawer"></a> <a href="screenshots/cfg.png"><img width="190" src="screenshots/cfg.png" alt="Settings"></a>
