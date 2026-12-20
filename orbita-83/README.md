@@ -1,10 +1,10 @@
-# Orbita 83 · v6.8
+# Orbita 83 · v6.9
 
 An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between 17 channels without leaving your home screen.
 
-[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.8.apk) · [6.8 WLAN source](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.8) · [6.7 Android Studio ZIP](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.7_AndroidStudio.zip) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.9.apk) · [6.9 drawer source](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.9) · [6.7 Android Studio ZIP](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.7_AndroidStudio.zip) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
-New in 6.8 • WLAN now finds devices that answer a ping even when they advertise no services. Local DNS can supply their names. Sleeping devices may be missed.
+New in 6.9 • USE shows your most opened apps first and puts the Favorites grid at the bottom. Apps on Home or in Favorites stay out of the ranking until removed from both. Search and slot selection still show all apps.
 
 ## English edition
 
@@ -20,7 +20,7 @@ Install the APK on Android 8 or later. Open Orbita 83 and select it as your defa
 
 ### Launch an app
 
-Swipe up on Home or Flex. Hold the background for settings. Tap a + in the first four rows to add a favorite. Search by name or sort the remaining apps by name, install date or USE. USE counts launches from Orbita on this device. Hold an icon in Other Apps for app info or uninstall options.
+Swipe up on Home or Flex. Hold the background for settings. Tap a + in Favorites to add a favorite. Search by name or sort the remaining apps by name, install date or USE. USE counts launches from Orbita on this device. Hold an icon in Other Apps for app info or uninstall options.
 
 ### Tune the console
 
