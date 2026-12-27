@@ -1,10 +1,10 @@
-# Orbita 83 · v6.9.4
+# Orbita 83 · v6.10
 
-An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between 17 channels without leaving your home screen.
+An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 18 channels without leaving your home screen.
 
-[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.9.4.apk) · [6.9.4 drawer source](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.9.4) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.10.apk) · [6.10 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.10) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
-New in 6.9.4 • Long-press a favorite to replace, swap or remove it, or use the same actions as in Other Apps. Open the app, view app info, manage notifications, share its Play Store link or uninstall a non-system app.
+New in 6.10 • Enable NEO / PLANETARY DEFENSE in settings for close approaches, impact-risk rankings and recorded fireballs. The launcher and live wallpaper share the same data.
 
 ## English edition
 
