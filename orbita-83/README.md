@@ -1,10 +1,10 @@
-# Orbita 83 · v6.10.1
+# Orbita 83 · v6.11
 
-An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 18 channels without leaving your home screen.
+An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 19 channels without leaving your home screen.
 
-[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.10.1.apk) · [6.10.1 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.10.1) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.11.apk) · [6.11 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.11) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
-New in 6.10.1 • NEO now uses English and highlights recorded atmospheric flashes within 200 km of your location.
+New in 6.11 • Explore 521 submarine cable systems in SUBSEA. Compare the late 2022 map with recent reports and Internet anomalies.
 
 ## English edition
 
