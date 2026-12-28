@@ -1,16 +1,20 @@
-# Orbita 83 · v6.11
+# Orbita 83 · v6.12
 
-An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 19 channels without leaving your home screen.
+An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 20 channels without leaving your home screen.
 
-[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.11.apk) · [6.11 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.11) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.12.apk) · [6.12 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.12) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
-New in 6.11 • Explore 521 submarine cable systems in SUBSEA. Compare the late 2022 map with recent reports and Internet anomalies.
+New in 6.12 • Hold the background to pause channel rotation. Enable PUBLIC IP / GEO in CFG to see your Internet exit.
 
 ## English edition
 
 <a href="screenshots/earth.png"><img width="190" src="screenshots/earth.png" alt="Home"></a> <a href="screenshots/flex.png"><img width="190" src="screenshots/flex.png" alt="Flex preview"></a> <a href="screenshots/apps.png"><img width="190" src="screenshots/apps.png" alt="App drawer"></a> <a href="screenshots/cfg.png"><img width="190" src="screenshots/cfg.png" alt="Settings"></a>
 
 Captured in English on an offline Android emulator. A CITY label marks the fallback location. Flex appears inside its phone preview. Live readings depend on the device, permissions and network.
+
+## Public IP / GEO
+
+Enable PUBLIC IP / GEO to see the IPv4 or IPv6 address used for the lookup. The globe estimates the network exit location, which can differ from your GPS position. A VPN or mobile gateway may place it far away. The lookup provider sees the public IP. Orbita sends no GPS coordinates or device IDs for this feature. [Example with test data](screenshots/modules/public-ip.png) · [IPWhois](https://ipwhois.io/documentation)
 
 ## Quick start
 
@@ -20,7 +24,7 @@ Install the APK on Android 8 or later. Open Orbita 83 and select it as your defa
 
 ### Launch an app
 
-Swipe up on Home or Flex. Hold the background for settings. Tap a + in Favorites to add a favorite. Search by name or sort the remaining apps by name, install date or USE. USE counts launches from Orbita on this device. Hold an icon in Other Apps for app info or uninstall options.
+Swipe up on Home or Flex. Tap CFG for settings. Hold the background to pause channel rotation and release to resume. Tap a + in Favorites to add a favorite. Search by name or sort the remaining apps by name, install date or USE. USE counts launches from Orbita on this device. Hold an icon in Other Apps for app info or uninstall options.
 
 ### Tune the console
 
