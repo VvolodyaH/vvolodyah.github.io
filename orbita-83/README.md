@@ -1,10 +1,10 @@
-# Orbita 83 · v6.12
+# Orbita 83 · v6.12.1
 
 An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 20 channels without leaving your home screen.
 
-[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.12.apk) · [6.12 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.12) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.12.1.apk) · [6.12.1 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.12.1) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
-New in 6.12 • Hold the background to pause channel rotation. Enable PUBLIC IP / GEO in CFG to see your Internet exit.
+New in 6.12.1 • SUBSEA cables now stay orange in every view. Selected routes are brighter and thicker.
 
 ## English edition
 
