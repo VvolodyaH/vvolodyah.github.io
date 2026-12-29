@@ -1,10 +1,10 @@
-# Orbita 83 · v6.13
+# Orbita 83 · v6.14
 
 An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 20 channels without leaving your home screen.
 
-[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.13.apk) · [6.13 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.13) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.14.apk) · [6.14 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.14) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
-New in 6.13 • Adaptive frame rates, fewer sensor reads and optional Deep Sleep. Turn it on in CFG to pause location, weather and hinge sensing while the screen is off.
+New in 6.14 • Open CFG → THEMES to choose Original or CRT 83. Preview the curved glass, beige monitor frames and keycaps. Your channels, alerts and color palette stay as configured.
 
 ## English edition
 
