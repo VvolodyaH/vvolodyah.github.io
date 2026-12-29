@@ -1,10 +1,10 @@
-# Orbita 83 · v6.12.1
+# Orbita 83 · v6.12.2
 
 An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 20 channels without leaving your home screen.
 
-[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.12.1.apk) · [6.12.1 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.12.1) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.12.2.apk) · [6.12.2 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.12.2) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
-New in 6.12.1 • SUBSEA cables now stay orange in every view. Selected routes are brighter and thicker.
+New in 6.12.2 • Orbita reads cell and Wi-Fi link details only when their channels are visible. Returning to Home respects the location retry timer.
 
 ## English edition
 
@@ -94,7 +94,7 @@ The rotating globe uses Natural Earth coastlines. The daylight boundary follows 
 
 <a href="screenshots/modules/wifi.png"><img width="620" alt="Local Wi-Fi — Orbita 83 sample display" src="screenshots/modules/wifi.png"></a>
 
-Read the network name, access point BSSID, primary channel, frequency, signal in dBm and negotiated link rate in Mb/s. Each 14-second check combines the device’s Wi-Fi address and default gateway with mDNS and SSDP replies. On private IPv4 Wi-Fi networks from /24 to /30, Orbita also sends up to two ICMP echo requests per address. Reverse DNS can identify devices that respond. HOST counts distinct addresses from the latest check. The panel favors advertised friendly names, then service or model names. Checks run every five minutes while Orbita is visible and unlocked. Silent devices and isolated clients may be missing. One device can use more than one address.
+Only WLAN reads Wi-Fi link details. Automatic device discovery runs independently when enabled. Read the network name, access point BSSID, primary channel, frequency, signal in dBm and negotiated link rate in Mb/s. Each 14-second check combines the device’s Wi-Fi address and default gateway with mDNS and SSDP replies. On private IPv4 Wi-Fi networks from /24 to /30, Orbita also sends up to two ICMP echo requests per address. Reverse DNS can identify devices that respond. HOST counts distinct addresses from the latest check. The panel favors advertised friendly names, then service or model names. Checks run every five minutes while Orbita is visible and unlocked. Silent devices and isolated clients may be missing. One device can use more than one address.
 
 ### `HF / PROPAGATION` · Radio reception paths
 
@@ -106,7 +106,7 @@ Arcs connect reporting stations from WSPR.live. The orange path runs from TX to 
 
 <a href="screenshots/modules/cellular.png"><img width="620" alt="Cellular signal — Orbita 83 sample display" src="screenshots/modules/cellular.png"></a>
 
-The panel prefers a registered 5G NR cell, then LTE. PCI identifies the physical cell. BAND and EARFCN or NR-ARFCN describe the radio channel. RSRP is received power in dBm. RSRQ and RSSNR or SS-SINR describe quality and interference in dB. The plot keeps 48 distinct power samples. AGE shows seconds since measurement and STALE appears after 45 seconds. Android may limit updates. Devices without a cellular modem skip this channel.
+CELL samples the modem only while displayed. A change alert compares the latest reading with the previous sample. Changes between visits may go unseen. The panel prefers a registered 5G NR cell, then LTE. PCI identifies the physical cell. BAND and EARFCN or NR-ARFCN describe the radio channel. RSRP is received power in dBm. RSRQ and RSSNR or SS-SINR describe quality and interference in dB. The plot keeps 48 distinct power samples. AGE shows seconds since measurement and STALE appears after 45 seconds. Android may limit updates. Devices without a cellular modem skip this channel.
 
 ### `SEISMIC / USGS` · Earthquakes
 
