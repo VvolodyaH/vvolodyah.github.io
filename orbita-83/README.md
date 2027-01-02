@@ -1,16 +1,20 @@
-# Orbita 83 · v6.18
+# Orbita 83 · v6.19
 
-An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 20 channels without leaving your home screen.
+An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 21 channels without leaving your home screen.
 
-[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.18.apk) · [6.18 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.18) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.19.apk) · [6.19 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.19) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
-New in 6.18 • Tap the left half of the background for the previous channel or the right half for the next. Both directions wrap around.
+New in 6.19 • WAR ROOM maps the last 24 hours of conflict reports. Enable it in CFG and download Qwen3 in AI CORE on ARM64 devices.
 
 ## English edition
 
 <a href="screenshots/earth.png"><img width="190" src="screenshots/earth.png" alt="Home"></a> <a href="screenshots/flex.png"><img width="190" src="screenshots/flex.png" alt="Flex preview"></a> <a href="screenshots/apps.png"><img width="190" src="screenshots/apps.png" alt="App drawer"></a> <a href="screenshots/cfg.png"><img width="190" src="screenshots/cfg.png" alt="Settings"></a>
 
 Captured in English on an offline Android emulator. A CITY label marks the fallback location. Flex appears inside its phone preview. Live readings depend on the device, permissions and network.
+
+## WAR ROOM / Global Conflicts
+
+Open CFG, enable WAR ROOM and select **AI CORE** to download Qwen3 1.7B (1.11 GB, ARM64 only). The optional channel reads eight English feeds, analyzes headlines and excerpts locally and shows reported attackers, targets and approximate locations. An orange arc indicates a reported connection. It does not show a measured trajectory. Yellow marks a location with no mapped attacker. The model can make mistakes. [Controls, data sources and limitations](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.19)
 
 ## Public IP / GEO
 
