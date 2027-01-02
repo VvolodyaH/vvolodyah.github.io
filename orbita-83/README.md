@@ -1,16 +1,22 @@
-# Orbita 83 · v6.22
+# Orbita 83 · v6.23
 
-An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 22 channels without leaving your home screen.
+An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 23 channels without leaving your home screen.
 
-[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.22.apk) · [6.22 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.22) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.23.apk) · [6.23 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.23) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
-New in 6.22 • MOTHER combines immediate notices with overnight analysis. All channels start enabled on new installations. Updates keep existing settings.
+New in 6.23 • Follow one public X account in a text-only channel and see its latest recent post in the NEWS ticker. No account is preselected.
 
 ## English edition
 
 <a href="screenshots/earth.png"><img width="190" src="screenshots/earth.png" alt="Home"></a> <a href="screenshots/flex.png"><img width="190" src="screenshots/flex.png" alt="Flex preview"></a> <a href="screenshots/apps.png"><img width="190" src="screenshots/apps.png" alt="App drawer"></a> <a href="screenshots/cfg.png"><img width="190" src="screenshots/cfg.png" alt="Settings"></a>
 
 Captured in English on an offline Android emulator. A CITY label marks the fallback location. Flex appears inside its phone preview. Live readings depend on the device, permissions and network.
+
+## X / Social Feed
+
+In CFG, choose X / Choose account and save one public handle, with or without @. The account field starts blank. Until you set it, automatic rotation skips this channel and no X feed is requested. The channel displays up to 40 recent text posts and cycles every nine seconds, splitting long posts across screens. Open a source from CFG / X. The NEWS ticker includes the newest post for 24 hours after publication, shortened to 180 characters if needed. Other headlines and market prices remain available.
+
+With online channel data enabled, the device sends the handle to nitter.mizuki.st and nitter.netbub.com over HTTPS approximately every 40 minutes while Orbita is visible. The unofficial feeds can lag, miss posts or stop working. A failed refresh keeps the local cache and retries after ten minutes. Deep Sleep pauses requests while asleep. Change or clear the account to erase its cached posts. No X login or AI is required.
 
 ## MOTHER / Onboard AI
 
