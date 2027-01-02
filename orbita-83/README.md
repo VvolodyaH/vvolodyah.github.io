@@ -1,10 +1,10 @@
-# Orbita 83 · v6.20
+# Orbita 83 · v6.21
 
 An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 22 channels without leaving your home screen.
 
-[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.20.apk) · [6.20 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.20) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.21.apk) · [6.21 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.21) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
-New in 6.20 • MOTHER writes a personal log on your phone while it charges. Enable MOTHER in CFG and set your operator name.
+New in 6.21 • MOTHER speaks up when a relevant change is detected, including on compact screens.
 
 ## English edition
 
@@ -14,7 +14,7 @@ Captured in English on an offline Android emulator. A CITY label marks the fallb
 
 ## MOTHER / Onboard AI
 
-Enable MOTHER in CFG, open Name and messages and enter an optional display name. AI CORE downloads Qwen3 1.7B once (1.11 GB, ARM64). The same model works without enabling WAR ROOM. The optional overnight job runs between 05:00 and 06:00 local time on external power, even in Deep Sleep. Android can delay or skip it. Unplugging stops automatic generation. Generate now also works on battery. The console cycles through up to four local messages about returning aboard, power, uptime and storage. The name is displayed on screen and stays out of the model prompt. Numbers and timestamps are device readings from generation time. The accompanying AI prose is fictional and can contain errors. Only the latest set is retained.
+Enable MOTHER in CFG and set your operator name under Name and messages. AI CORE shares Qwen3 1.7B (1.11 GB, ARM64) with WAR ROOM. On external power between 05:00 and 06:00 local time, Qwen prepares up to 36 short English notices. Android may defer or skip the run. Generate now also works on battery. While Orbita is visible and unlocked, rules check for relevant changes in habits, battery, travel, weather, global events, sky events and device status. Measured values are added when a notice appears. The terminal stays quiet when nothing qualifies. MOTHER uses no calendar data and requests no additional GPS fixes. Disable it to erase the local 30-day summaries.
 
 ## WAR ROOM / Global Conflicts
 
