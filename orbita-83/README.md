@@ -1,16 +1,20 @@
-# Orbita 83 · v6.19
+# Orbita 83 · v6.20
 
-An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 21 channels without leaving your home screen.
+An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 22 channels without leaving your home screen.
 
-[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.19.apk) · [6.19 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.19) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.20.apk) · [6.20 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.20) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
-New in 6.19 • WAR ROOM maps the last 24 hours of conflict reports. Enable it in CFG and download Qwen3 in AI CORE on ARM64 devices.
+New in 6.20 • MOTHER writes a personal log on your phone while it charges. Enable MOTHER in CFG and set your operator name.
 
 ## English edition
 
 <a href="screenshots/earth.png"><img width="190" src="screenshots/earth.png" alt="Home"></a> <a href="screenshots/flex.png"><img width="190" src="screenshots/flex.png" alt="Flex preview"></a> <a href="screenshots/apps.png"><img width="190" src="screenshots/apps.png" alt="App drawer"></a> <a href="screenshots/cfg.png"><img width="190" src="screenshots/cfg.png" alt="Settings"></a>
 
 Captured in English on an offline Android emulator. A CITY label marks the fallback location. Flex appears inside its phone preview. Live readings depend on the device, permissions and network.
+
+## MOTHER / Onboard AI
+
+Enable MOTHER in CFG, open Name and messages and enter an optional display name. AI CORE downloads Qwen3 1.7B once (1.11 GB, ARM64). The same model works without enabling WAR ROOM. The optional overnight job runs between 05:00 and 06:00 local time on external power, even in Deep Sleep. Android can delay or skip it. Unplugging stops automatic generation. Generate now also works on battery. The console cycles through up to four local messages about returning aboard, power, uptime and storage. The name is displayed on screen and stays out of the model prompt. Numbers and timestamps are device readings from generation time. The accompanying AI prose is fictional and can contain errors. Only the latest set is retained.
 
 ## WAR ROOM / Global Conflicts
 
