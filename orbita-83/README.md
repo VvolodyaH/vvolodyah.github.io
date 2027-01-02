@@ -1,10 +1,10 @@
-# Orbita 83 · v6.21
+# Orbita 83 · v6.22
 
 An Android launcher and live wallpaper with a rotating Earth, local weather and a scrolling terminal. Tap the background to switch between up to 22 channels without leaving your home screen.
 
-[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.21.apk) · [6.21 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.21) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
+[**GitHub project**](https://github.com/VvolodyaH/orbita-83) · [**Download APK**](https://raw.githubusercontent.com/VvolodyaH/vvolodyah.github.io/main/orbita-83/Orbita83_6.22.apk) · [6.22 build notes](https://github.com/VvolodyaH/orbita-83/tree/main/releases/6.22) · [Website](https://vvolodyah.github.io/orbita-83/) · [SHA-256](SHA256SUMS.txt)
 
-New in 6.21 • MOTHER speaks up when a relevant change is detected, including on compact screens.
+New in 6.22 • MOTHER combines immediate notices with overnight analysis. All channels start enabled on new installations. Updates keep existing settings.
 
 ## English edition
 
@@ -14,7 +14,7 @@ Captured in English on an offline Android emulator. A CITY label marks the fallb
 
 ## MOTHER / Onboard AI
 
-Enable MOTHER in CFG and set your operator name under Name and messages. AI CORE shares Qwen3 1.7B (1.11 GB, ARM64) with WAR ROOM. On external power between 05:00 and 06:00 local time, Qwen prepares up to 36 short English notices. Android may defer or skip the run. Generate now also works on battery. While Orbita is visible and unlocked, rules check for relevant changes in habits, battery, travel, weather, global events, sky events and device status. Measured values are added when a notice appears. The terminal stays quiet when nothing qualifies. MOTHER uses no calendar data and requests no additional GPS fixes. Disable it to erase the local 30-day summaries.
+REACTIVE handles 36 conditions without a model. INTELLIGENCE uses local Qwen3 to select and combine measured trends and choose a delivery window. Automatic analysis runs between 05:00 and 06:00 local time on external power, subject to Android scheduling. Generate now also works on battery. Messages are in English. Turn off MOTHER to erase its 30-day summaries. No calendar data or extra GPS requests are used. On a new installation all channel switches are enabled, including PUBLIC IP (ipwho.is). Device support and permissions still apply. The first launch on ARM64 offers an optional 1.11 GB Qwen3 download from Hugging Face, shared with WAR ROOM. Choose Later to defer it to CFG / AI CORE.
 
 ## WAR ROOM / Global Conflicts
 
@@ -22,7 +22,7 @@ Open CFG, enable WAR ROOM and select **AI CORE** to download Qwen3 1.7B (1.11 GB
 
 ## Public IP / GEO
 
-Enable PUBLIC IP / GEO to see the IPv4 or IPv6 address used for the lookup. The globe estimates the network exit location, which can differ from your GPS position. A VPN or mobile gateway may place it far away. The lookup provider sees the public IP. Orbita sends no GPS coordinates or device IDs for this feature. [Example with test data](screenshots/modules/public-ip.png) · [IPWhois](https://ipwhois.io/documentation)
+PUBLIC IP / GEO shows the IPv4 or IPv6 address used for the lookup. The globe estimates the network exit location, which can differ from your GPS position. A VPN or mobile gateway may place it far away. The lookup provider sees the public IP. Orbita sends no GPS coordinates or device IDs for this feature. [Example with test data](screenshots/modules/public-ip.png) · [IPWhois](https://ipwhois.io/documentation)
 
 ## Quick start
 
